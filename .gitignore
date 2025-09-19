@@ -1,0 +1,9 @@
+# Cache files
+conf/cached_layouts
+
+# Temporary files
+*.tmp
+*.lock
+
+# Log files
+*.log
